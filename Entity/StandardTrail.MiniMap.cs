@@ -113,7 +113,7 @@ namespace BhModule.Community.Pathing.Entity {
             float[][]  glowDistances = null;
             GlowFrame  glow          = default;
 
-            if (glowSpeed > 0 && TryGetGlowFrame(in projection, scale, glowSpeed, trailColor, out glow)) {
+            if (this.MapShowDirection && glowSpeed > 0 && TryGetGlowFrame(in projection, scale, glowSpeed, trailColor, out glow)) {
                 glowDistances = GetGlowDistances(sectionPoints);
             }
 

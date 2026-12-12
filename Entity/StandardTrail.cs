@@ -37,6 +37,7 @@ namespace BhModule.Community.Pathing.Entity {
             Populate_Texture(collection, resourceManager);
             Populate_Cull(collection, resourceManager);
             Populate_MapVisibility(collection, resourceManager);
+            Populate_MapShowDirection(collection, resourceManager);
             Populate_CanFade(collection, resourceManager);
             Populate_IsWall(collection, resourceManager);
 

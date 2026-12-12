@@ -186,6 +186,9 @@
     <Compile Include="Entity\StandardTrail[minimapvisibility,mapvisibility,ingamevisibility].cs">
       <DependentUpon>StandardTrail.cs</DependentUpon>
     </Compile>
+    <Compile Include="Entity\StandardTrail[mapshowdirection].cs">
+      <DependentUpon>StandardTrail.cs</DependentUpon>
+    </Compile>
     <Compile Include="Entity\StandardTrail[texture].cs">
       <DependentUpon>StandardTrail.cs</DependentUpon>
     </Compile>

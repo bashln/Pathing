@@ -14,6 +14,7 @@ namespace BhModule.Community.Pathing.State.UserResources.Population {
         public bool          MapVisibility     { get; set; } = true;
         public bool          InGameVisibility  { get; set; } = true;
         public float         TrailScale        { get; set; } = 1.0f;
+        public bool          MapShowDirection  { get; set; } = true;
 
     }
 }
