@@ -118,6 +118,7 @@ namespace BhModule.Community.Pathing.UI.Presenter {
                     _module.PackInitiator.LoadMapFromEachPackStarted -= PackInitiatorOnLoadMapFromEachPackStarted;
                     _module.PackInitiator.LoadMapFromEachPackFinished -= PackInitiatorOnLoadMapFromEachPackFinished;
                     _module.PackInitiator.PackState.CategoryStates.CategoryInactiveChanged -= CategoryStatesOnCategoryInactiveChanged;
+                    _module.PackInitiator.PackState.CategoryStates.CategoryStatesOptimized -= CategoryStatesOnCategoryStatesOptimized;
                 }
             }
 
